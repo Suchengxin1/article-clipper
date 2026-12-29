@@ -1,0 +1,10 @@
+# 运行时产物与依赖（不进仓库）
+work/
+pylibs/
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -28,6 +28,8 @@
 
 - 推荐：`git clone https://github.com/Suchengxin1/article-clipper.git`，以后更新在目录里 `git pull` 一次就是最新版
 - 或在仓库页点 **Code → Download ZIP** 解压
+- **最新版直链**（永远指向 main 最新，不用管版本号）：`https://github.com/Suchengxin1/article-clipper/archive/refs/heads/main.zip`
+  （解压出来文件夹叫 `article-clipper-main`，**改回 `article-clipper`**）
 - 或者直接把地址发给你的 AI：「这是一个把文章存进知识库的技能包，地址是 https://github.com/Suchengxin1/article-clipper 。你把它下载下来，照着里面的《先读我-给你的AI.md》帮我装到知识库里。」
 
 ## 手动跑一下看看
